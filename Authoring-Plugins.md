@@ -1,12 +1,9 @@
-# Contents
-
-
 # Plugins
 The behaviour of MapThing can be extended and modified by implementing plugins. Plugins are written as NodeJS packages.
 MapThing provides a javascript API for creating GUI elements and interacting with the map object.
 
 # Package.json
-A `package.json` file is require for MapThing to load the plugin. This is a standard NPM `package.json` file which should declare a `main` and `name` field as described [here](https://docs.npmjs.com/files/package.json#main).
+A `package.json` file is require for MapThing to load the plugin. This is a standard NPM `package.json` file which should declare a `main`, `name` and `description` field as described [here](https://docs.npmjs.com/files/package.json#main).
 
 # Plugin `exports`
 
