@@ -13,18 +13,19 @@ The `setup` function should accept a single argument which is the `state` of the
 ## Plugin template
 
 main.js:
+
     module.exports.setup = function(){
         console.log("Doing the plugin setup...");
     };
 
 package.json:
 
-   {
-       "name": "MyPlugin",
-       "version": 1.0.0
-       "description": "Plugin which does some stuff",
-       "main": "main.js"
-   }
+`   {`
+       `"name": "MyPlugin",`
+       `"version": 1.0.0`
+       `"description": "Plugin which does some stuff",`
+       `"main": "main.js"`
+   `}`
 
     
 
